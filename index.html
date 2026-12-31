@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f3">
+  <meta name="description" content="Satu halaman kecil untuk seseorang yang spesial, menyambut tahun yang baru.">
+  <title>Untuk Kamu — Tahun Baru 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="party-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="twinkle-field" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Kembali ke awal"><span class="brand-heart">♥</span> little page for you</a>
+    <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span><span id="musicLabel">Putar musik</span>
+    </button>
+  </header>
+
+  <main class="deck" id="deck">
+    <section class="slide active" data-slide="0" aria-label="Pembuka">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> 31 Desember 2026 <span class="eyebrow-dot"></span></div>
+        <div class="tiny-sparkle sparkle-a">✦</div>
+        <div class="tiny-sparkle sparkle-b">✧</div>
+        <div class="hero-heart" aria-hidden="true"><span>♥</span></div>
+        <p class="script-line">hey, cayaanggg...</p>
+        <h1>Sebelum tahun<br><em>berganti,</em></h1>
+        <p class="hero-copy">ada satu hal yang pengin aku bilang ke orang yang paling pengin aku temui di setiap cerita.</p>
+        <p class="hero-for">buat kamu, cantiknya ♡</p>
+        <button class="primary-button next-button" type="button">Buka kejutan kecil ini <span>→</span></button>
+        <div class="scroll-note">dibuat dengan banyak rasa sayang</div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="1" aria-label="Menuju tahun baru" hidden>
+      <div class="section-content countdown-content">
+        <p class="eyebrow">✦　sebentar lagi, lembar baru dimulai　✦</p>
+        <h2>Satu tahun lagi,<br><em>semoga tetap kita.</em></h2>
+        <p class="section-copy">Kita mungkin nggak selalu punya hari yang sempurna. Tapi aku bersyukur, sejauh ini masih ada kamu di cerita aku.</p>
+        <div class="countdown-card">
+          <p class="countdown-caption" id="countdownCaption">Menuju 1 Januari 2027</p>
+          <div class="countdown" aria-live="polite">
+            <div><strong id="days">00</strong><span>hari</span></div>
+            <b>:</b>
+            <div><strong id="hours">00</strong><span>jam</span></div>
+            <b>:</b>
+            <div><strong id="minutes">00</strong><span>menit</span></div>
+            <b>:</b>
+            <div><strong id="seconds">00</strong><span>detik</span></div>
+          </div>
+          <div class="countdown-bottom"><span>✦</span> hitung mundur menuju awal yang baru <span>✦</span></div>
+        </div>
+        <p class="small-note">Apa pun angka di kalender nanti, aku tetap mau belajar jadi lebih baik bareng kamu.</p>
+        <div class="nav-row"><button class="text-button back-button" type="button">← Kembali</button><button class="primary-button next-button" type="button">Lanjut <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="2" aria-label="Tentang kita" hidden>
+      <div class="section-content memory-content">
+        <p class="eyebrow">sedikit kilas balik</p>
+        <h2>Hal sederhana,<br><em>tapi berarti.</em></h2>
+        <p class="section-copy">Dari awal cerita kita sampai hari ini, ada banyak hal kecil yang diam-diam jadi favorit aku.</p>
+        <div class="memory-list">
+          <article class="memory-item"><span class="memory-number">01</span><div><h3>Awal dari kita</h3><p>18 September 2025, pukul 22.35. Salah satu waktu yang bakal selalu aku ingat.</p></div><span class="memory-icon">♡</span></article>
+          <article class="memory-item"><span class="memory-number">02</span><div><h3>Cerita sehari-hari</h3><p>Obrolan random, kabar kecil, ketawa, dan hal-hal sederhana yang bikin hari terasa lebih ramai.</p></div><span class="memory-icon">☁</span></article>
+          <article class="memory-item"><span class="memory-number">03</span><div><h3>Tetap memilih</h3><p>Belajar memahami, saling dengar, dan memperbaiki saat ada yang belum baik-baik saja.</p></div><span class="memory-icon">✿</span></article>
+        </div>
+        <div class="nav-row"><button class="text-button back-button" type="button">← Kembali</button><button class="primary-button next-button" type="button">Ada surat buat kamu <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="3" aria-label="Surat untuk kamu" hidden>
+      <div class="section-content letter-content">
+        <p class="eyebrow">dari aku, untuk kamu</p>
+        <h2>Ada yang ingin<br><em>aku sampaikan.</em></h2>
+        <div class="letter-card" id="letterCard">
+          <div class="letter-top"><span>untuk cantiknya</span><span>♡</span></div>
+          <div class="letter-seal">♥</div>
+          <div class="letter-preview" id="letterPreview">
+            <p>Ada surat kecil yang aku simpan khusus buat kamu.</p>
+            <button class="open-letter" id="openLetter" type="button">Buka suratnya ♡</button>
+          </div>
+
+<div class="letter-full" id="letterFull" hidden>
+  <p>Hai, cantiknyaaa...</p>
+
+  <p>Nggak terasa ya, kita sudah sampai di penghujung tahun lagi. Ada banyak hal yang terjadi selama tahun ini. Ada hari-hari yang dipenuhi tawa, ada rindu yang harus kita tahan karena jarak, dan ada juga keadaan yang mungkin tanpa sadar membuat kita saling menyakiti.</p>
+
+  <p>Sebelum tahun ini benar-benar berakhir, aku mau bilang sesuatu yang mungkin nggak selalu bisa aku ungkapkan dengan baik lewat kata-kata.</p>
+
+  <p>Terima kasih sudah hadir di hidup aku. Terima kasih karena sudah menjadi bagian dari banyak cerita yang aku jalani. Mungkin buat orang lain, hal-hal kecil yang kita lakukan terlihat sederhana. Tapi buat aku, semuanya punya arti yang nggak sederhana. Ada banyak momen tentang kamu yang ingin aku simpan baik-baik.</p>
+
+  <p>Aku tahu, selama kita bersama, aku belum selalu menjadi seseorang yang bisa memahami kamu dengan sempurna. Ada kalanya aku salah bicara, terlalu diam, sulit menjelaskan apa yang sebenarnya aku rasakan, atau tanpa sadar membuat kamu merasa kurang dicintai.</p>
+
+  <p>Maaf ya, kalau masih ada sikap aku yang membuat kamu sedih. Aku juga masih belajar. Belajar menjadi seseorang yang lebih baik dalam mencintai kamu, lebih sabar memahami perasaan kamu, dan lebih dewasa menghadapi setiap perbedaan di antara kita.</p>
+
+  <p>Aku nggak mau menjanjikan kalau tahun depan semuanya akan selalu indah. Kita tetap manusia yang bisa lelah, bisa salah paham, dan bisa punya hari-hari yang nggak sesuai harapan.</p>
+
+  <p>Tapi satu hal yang ingin aku usahakan adalah jangan sampai kita berhenti saling memilih hanya karena sedang berada di hari yang sulit.</p>
+
+  <p>Aku ingin melihat kamu semakin bahagia, semakin dekat dengan semua hal yang kamu impikan, dan semakin bangga dengan diri kamu sendiri. Aku ingin menjadi seseorang yang bisa ikut merayakan keberhasilan kamu, menemani kamu ketika lelah, mendengarkan cerita-cerita kecil kamu, dan menjadi tempat kamu pulang ketika dunia terasa terlalu ramai.</p>
+
+  <p>Aku juga berharap suatu hari nanti, jarak yang sekarang sering membuat kita hanya bisa saling merindukan, nggak lagi menjadi alasan untuk menahan keinginan sederhana seperti bertemu, menggenggam tangan, atau sekadar duduk berdua tanpa harus menghitung waktu kapan kita bisa bersama lagi.</p>
+
+  <p>Sayang, aku nggak tahu akan seperti apa perjalanan kita ke depannya. Aku nggak bisa melihat semua hal yang menunggu di depan sana. Tapi di antara banyak hal yang belum aku ketahui, ada satu keinginan yang masih sama: aku ingin tetap menemukan kamu di cerita-cerita berikutnya.</p>
+
+  <p>Terima kasih sudah menjadi kamu. Terima kasih sudah menjadi seseorang yang punya tempat tersendiri di hati aku.</p>
+
+  <p>Kalau tahun ini adalah bagian dari cerita kita, semoga tahun depan menjadi bab baru yang lebih indah untuk kita tulis bersama.</p>
+
+  <p>Dan jika nanti waktu terus berjalan, tahun berganti berkali-kali, aku harap nama yang masih ingin aku sebut dalam doa-doa kecilku tetaplah nama kamu.</p>
+
+  <p class="letter-sign">
+    I love you, lebih dari yang mungkin selama ini berhasil aku tunjukkan.
+    <br><br>
+    Dari aku, yang masih ingin dan akan terus belajar mencintai kamu.
+    <br>
+    <strong>acuuu ♡</strong>
+  </p>
+</div>
+
+        </div>
+        <div class="nav-row"><button class="text-button back-button" type="button">← Kembali</button><button class="primary-button next-button" type="button">Harapan kita <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="4" aria-label="Harapan tahun baru">
+      <div class="section-content wishes-content">
+        <p class="eyebrow">hal-hal yang ingin aku usahakan</p>
+        <h2>Di tahun 2027,<br><em>semoga kita...</em></h2>
+        <div class="wish-grid">
+          <div class="wish-card"><span>♡</span><h3>Lebih saling dengar</h3><p>Bukan cuma menunggu giliran bicara, tapi benar-benar mencoba memahami.</p></div>
+          <div class="wish-card"><span>✿</span><h3>Lebih banyak waktu</h3><p>Menciptakan kenangan baru, meski kadang jarak membatasi.</p></div>
+          <div class="wish-card"><span>☼</span><h3>Tumbuh bersama</h3><p>Mendukung mimpi masing-masing tanpa lupa merawat hubungan.</p></div>
+          <div class="wish-card"><span>∞</span><h3>Nggak mudah menyerah</h3><p>Memilih untuk memperbaiki, bukan saling menjauh saat ada masalah.</p></div>
+        </div>
+        <p class="wish-footnote">Ini bukan janji bahwa semuanya akan selalu mudah. Ini niat aku untuk terus mengusahakannya.</p>
+        <div class="nav-row"><button class="text-button back-button" type="button">← Kembali</button><button class="primary-button next-button" type="button">Satu hal terakhir <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="slide final-slide" data-slide="5" aria-label="Selamat tahun baru">
+      <div class="section-content final-content">
+        <div class="final-stars" aria-hidden="true">✦　✧　✦　✧　✦</div>
+        <p class="script-line">one more year with you</p>
+        <h2>Selamat Tahun<br><em>Baru 2027!</em></h2>
+        <p class="final-copy">Semoga hal-hal baik menemukan jalan ke kamu. Semoga kamu selalu punya alasan untuk tersenyum, dan semoga aku masih boleh jadi salah satu alasan itu.</p>
+        <div class="final-note">Terima kasih sudah jadi bagian dari cerita aku.<br><strong>Let's make more memories, sayang. ♡</strong></div>
+        <button class="celebrate-button" id="celebrateButton" type="button">Rayakan bareng aku! <span>✦</span></button>
+        <p class="final-sign">— dari acuuu, yang sayang kamu.</p>
+        <button class="restart-button" id="restartButton" type="button">Baca dari awal ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="progress-track"><span id="progressBar"></span></div>
+    <span id="slideCounter">01 / 06</span>
+  </footer>
+
+  <audio id="backgroundMusic" src="assets/backsound.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
